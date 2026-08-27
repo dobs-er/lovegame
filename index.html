@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lovegame</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+    <main class="stage" id="stage">
+      <section class="scene scene--ask" id="scene-ask">
+        <p class="eyebrow">To the love of my life</p>
+        <h1 class="question">Will you marry me?</h1>
+        <p class="sub">will you spend the rest of your life with me?</p>
+
+        <div class="button-row">
+          <button class="btn btn--yes" id="yesBtn" type="button">Yes</button>
+          <button class="btn btn--no" id="noBtn" type="button">No</button>
+        </div>
+
+        <p class="taunt" id="taunt" aria-live="polite"></p>
+      </section>
+
+      <section class="scene scene--yes" id="scene-yes" hidden>
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="88" height="88">
+            <circle
+              cx="60"
+              cy="72"
+              r="34"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="6"
+            />
+            <path d="M40 46 L60 8 L80 46 Z" fill="currentColor" />
+            <circle
+              cx="60"
+              cy="30"
+              r="9"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="5"
+            />
+          </svg>
+        </div>
+        <p class="eyebrow eyebrow--gold">she said</p>
+        <h2 class="yes-title">Yes.</h2>
+        <p class="yes-sub" id="yesSub">
+          You are the one I want to spend the rest of my life with. I can't wait
+          till you say 'I DO'
+        </p>
+        <button class="btn btn--continue" id="continueBtn" type="button">
+          Keep going &rarr;
+        </button>
+      </section>
+
+      <section class="scene scene--note" id="scene-note" hidden>
+        <p class="eyebrow eyebrow--gold">one more thing</p>
+        <h2 class="note-title">Forever starts now.</h2>
+        <p class="note-body" id="noteBody">
+          I will cherish and protect our love &mdash; you see that Black Swift?
+          I will buy that for you.
+        </p>
+        <div class="stamp">est. today</div>
+      </section>
+    </main>
+
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
